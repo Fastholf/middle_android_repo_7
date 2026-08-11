@@ -143,7 +143,7 @@ fun ProductCard(
     Card(
         modifier = modifier
             .fillMaxWidth()
-            .semantics {
+            .semantics(mergeDescendants = true) {
                 //
             }
     ) {
